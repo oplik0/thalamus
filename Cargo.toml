@@ -58,7 +58,7 @@ sha2 = "0.10"
 
 # HTTP Signatures (RFC 9421)
 ed25519-dalek = { version = "2.1.1", features = ["rand_core", "serde"] }
-rsa = { version = "0.9.8", features = ["sha2", "pem"] }
+rsa = { version = "0.10.0", features = ["sha2", "pem"] }
 p256 = { version = "0.13.2", features = ["ecdsa", "pem"] }
 form_urlencoded = "1.2.1"
 
